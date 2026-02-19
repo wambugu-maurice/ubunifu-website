@@ -1,0 +1,571 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.page1{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    
+
+    
+}
+
+.navbar{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    background: linear-gradient( to right , #FF214F 50% , white 50%);
+    
+    
+}
+
+.navbar img{
+    width: 6%;
+    height: 10%;
+    margin-top: 40px;
+    margin-left: 100px;
+}
+
+.navbar ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+}
+
+.navbar ul li{
+     margin: 33px;
+     font-size: 17px;
+    margin-bottom: 1px;
+
+}
+
+.navbar ul li button{
+     border-radius: 55px;
+     padding: 10px 45px 10px 45px;
+     border: none;
+}
+
+.leftpage{
+    height: 90%;
+    width: 50%;
+    background: #FF214F;
+    
+   
+}
+
+.leftpage h1,
+.leftpage p,
+.leftpage button{
+    margin-left: 60px;
+}
+
+
+.leftpage h1 {
+    margin-top: 10px;
+    margin: 0px 0px 0px 60px;
+    font-size: 90px;
+}
+
+.leftpage p{
+    color: white;
+    margin-top: 50px;
+    font-size: 20px;
+}
+
+.leftpage button {
+    border-radius: 45%;
+    width: 10%;
+    height: 10%;
+    border: none;
+    background: black;
+}
+
+.fa-arrow-right{
+    color: #FF214F;
+}
+.rightpage{
+    display: flex;
+    flex-direction: row;
+    height: 90%;
+    width: 50%;
+    overflow: hidden;
+    background-image: url(/images/fisrt\ image.jpg);
+    background-size: 1000px;
+    
+}
+
+.hey{
+    height: 61%;
+    width: 60%;
+    background: white;
+    margin-top: 210px;
+}
+.hey img {
+    width: 20%;
+    height: 20%;
+    margin: 60px;
+}
+
+.hey p{
+    font-size: 38px;
+    margin-top: 5px;
+    margin-left: 60px;
+    
+}
+
+.page2{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.workplaces{
+    height: 10%;
+    width: 100%;
+    display: flex;
+
+   
+    
+}
+
+.introtext p{
+    display: flex;
+    margin-left: 60px;
+}
+
+
+.workplaces .image1,
+.workplaces .image2, 
+.workplaces .image3, 
+.workplaces .image4, 
+.workplaces .image5 
+{
+   width: 200px;
+   height: 70%;
+   display: flex;
+   justify-content: space-between;
+   margin: 0px 10px 0px 60px;
+   
+   
+   
+}
+
+.workplacestext{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    
+}
+
+.leftside{
+    height: 100%;
+    width: 70%;
+    margin: 60px 0px 0px 60px;
+    font-size: 40px;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+
+.leftside h2{
+    max-width: 390px;
+}
+
+.leftsidebtn button{ 
+    height: 60%;
+    width: 240px;
+    margin-top: 20px;
+   margin: 30px 0px 0px 30px;
+    border-radius: 50% ;
+    font-size: 80px;
+    color: white;
+    background: rgba(2, 2, 115, 0.861);
+    border: none;
+}
+
+
+.rightside{
+    display: flex;
+    height: 100%;
+    width: 20%;
+}
+
+
+.rightsidetext{
+    display: flex;
+    flex-direction: column;
+    font-weight: 100;
+    
+}
+
+.rightsidetext h2{
+    font-size: 20px;
+    margin-top: 60px;
+    margin-bottom: 0px;
+    
+}
+
+
+.accomplish{
+    height: 60vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 25px;
+}
+
+.accomplish .cards{
+    margin: 20px 60px 0px 60px;
+}
+
+.page3{
+    height: 100vh;
+    width: 100%;
+    background: black;
+    color: white;
+    
+}
+.page3mission{
+    color: white;
+    font-size: 40px;
+    margin-left: 60px;
+    
+}
+
+.page3mission h2 {
+    padding-top: 150px;
+    max-width: 900px;
+   
+}
+.admission{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column; 
+    background: black;
+    color: white;
+
+    
+    
+}
+.admissioncontent {
+    display: flex;
+    gap: 60px;
+    margin-left: 100px;
+    margin-bottom: 40px;
+  
+}
+
+.admissionno {
+    width: 80px;
+}
+
+.admissionheader {
+    width: 300px;
+}
+
+.admissionp {
+    max-width: 600px;
+}
+
+.qoute p{
+    margin-top: 10px;
+    padding-left: 300px; 
+    font-size: 20px;
+    color: white;
+}
+
+
+.pathways{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+   
+    
+}
+
+.pathwaysheader h2,
+.pathwaysheader p{
+    margin-left: 100px;
+    margin-bottom: 0px;
+    
+   
+}
+.pathwaysheader h2{
+    font-size: 50px;
+    margin-bottom: 0px;
+
+}
+
+
+
+.pathway {
+   margin: 20px;
+    overflow: hidden;
+    display: block;
+     position: relative;
+   
+}
+
+ .pathway .pathwayoverlay{
+    position: absolute;
+    top: 50px;
+    left: 100px;
+    color: white;
+    font-size: 22px;
+    max-width: 100px;
+ }
+
+ 
+
+ .pathwayoverlay button {
+    width: 100%;
+ }
+
+
+.pathway img{
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+    margin: 10px;
+    
+}
+
+
+.page4{
+    height: 30vh;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.pag4header h2{
+    margin-top: 300px;
+    margin-left: 80px;
+    max-width: 700px;
+    font-size: 45px;
+}
+
+.demand{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    
+    
+}
+
+.discover{
+    max-width: 400px;
+    font-size: 35px;
+    margin-left: 60px;
+}
+.discover button{
+    width: 40%;
+    height: 10%;
+    color: white;
+    background: black;
+}
+.discovertext{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;   
+    
+}
+
+.discard {
+    font-size: 25px;
+    max-width: 250px;
+    margin: 25px;  
+    justify-content: center;
+    text-align: center;
+    margin-left: 60px;
+    border-bottom: 1px solid black;
+ 
+}
+
+.discard h2{
+    margin-top: 100px;
+}
+
+.calltoaction {
+    height: 100vh;
+    width: 100%;
+    margin-top: 600px;
+    background-size: cover;
+    color: white;
+    position: relative;
+    
+}
+
+.calltoaction img{
+   width: 100%;
+    
+}
+
+.calltoaction .actiontext h2{
+    color: white;
+    position: absolute;
+    top: 40px;
+    left: 60px;
+    font-size: 70px;
+    max-width: 800px;
+}
+
+.calltoaction .actiontext .smalltext  {
+    color: white;
+    position: absolute;
+    top: 500px;
+    left: 60px;
+    font-size: 20px;
+    max-width: 250px;
+}
+
+.calltoaction .actiontext .smalltext1  {
+    color: white;
+    position: absolute;
+    top: 500px;
+    left: 300px;
+    font-size: 20px;
+    max-width: 220px;
+}
+
+.newsupdates{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    
+    margin-top: 150px;
+}
+
+.newsheader {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.newsheader h2{
+    margin-top: 50px;
+    margin-left: 100px;
+}
+.newsheader p{
+    margin-top: 50px;
+    margin-right: 60px;
+}
+
+.updatecards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.newscards{
+    border: 1px solid white;
+    width: 25%;
+    height: 300px;
+    background: rgb(225, 9, 9);
+    
+}
+
+.newscards button{
+    margin-left: 40px;
+    margin-top: 40px;
+}
+
+.newscards p{
+    margin-top: 100px;
+    margin-left: 40px;
+    max-width: 250px;
+    font-size: 30px;
+}
+
+.lastheader{
+    margin-left: 60px;
+    font-size: 60px;
+   
+}
+
+.lastpage{
+    height: 70vh;
+    width: 100%;
+    background: url(/images/demo-branding-agency-bg-01.png);
+    background-size: cover;
+    display: flex;
+    
+}
+
+.leftclientelle{
+    max-width: 300px;
+    display: flex;
+    flex-direction: row;
+    margin-left: 90px;
+    font-size: 30px;
+    margin-top: 30px;
+}
+
+.rightclientelle{
+    max-width: 500px;
+    display: flex;
+    flex-direction: row;
+    margin-left: 110px;
+    font-size: 40px;
+}
+
+.lastimages{
+    display: flex;
+    height: 10vh;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.lastimages img{ 
+    margin-left: 150px; 
+    
+}
+
+.footer{
+    height: 70vh;
+    width: 100%;
+    display: flex;
+    background-color: black;
+    background: ("/images/last_image-removebg-preview.png") no-repeat;
+    background-size: auto;          
+    background-position: right bottom; 
+    color: white;
+    margin-top: 60px;
+}
+
+
+.footercontent{
+    max-width: 150px;
+    margin-left: 100px;
+    margin-top: 5px;
+    
+
+   
+}
+
+.footercontent h3{
+  padding-top: 110px;
+}
+
+.footercontent img{
+    width: 90px;
+    margin-top: 60px;
+}
+
+.lastimage{
+    position: relative;
+}
+.lastimage img{
+    position: absolute;
+   top: 20px;
+  
+}
